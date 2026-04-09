@@ -1,0 +1,24 @@
+{
+  "name": "@spinchange/cleetus",
+  "version": "0.1.0",
+  "description": "A Jest test runner with personality. Significant personality.",
+  "keywords": [
+    "jest",
+    "testing",
+    "cleetus",
+    "personality"
+  ],
+  "license": "MIT",
+  "author": "",
+  "type": "commonjs",
+  "main": "./src/reporter.js",
+  "bin": {
+    "cleetus": "bin/cleetus.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "peerDependencies": {
+    "jest": ">=27.0.0"
+  }
+}
